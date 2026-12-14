@@ -1,0 +1,137 @@
+{
+	"abstract" : true,
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"include"
+		],
+		"files" : 
+		[
+			"spindle/CMakeLists.txt",
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 66,
+				"parent" : 0
+			},
+			{
+				"file" : 0,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 1,
+				"parent" : 2
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	},
+	"id" : "spindle::@6890427a1f51a3e7e1df",
+	"interfaceIncludes" : 
+	[
+		{
+			"path" : "/Users/biasedlogic/Software/pico/spindle"
+		}
+	],
+	"interfaceSources" : 
+	[
+		{
+			"path" : "spindle/select.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "spindle/offset.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "spindle/onoff.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "spindle/pwm_clone.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "spindle/stepper.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "spindle/vfd/spindle.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "spindle/vfd/huanyang.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "spindle/vfd/huanyang2.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "spindle/vfd/h100.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "spindle/vfd/modvfd.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "spindle/vfd/gs20.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "spindle/vfd/yl620.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "spindle/vfd/nowforever.c",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"name" : "spindle",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"interfaceSourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12
+			],
+			"name" : "Source Files",
+			"sourceIndexes" : []
+		}
+	],
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

@@ -1,0 +1,5642 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "5X.elf"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"target_link_options",
+			"pico_add_map_output",
+			"pico_add_extra_outputs",
+			"target_link_libraries",
+			"pico_define_boot_stage2",
+			"add_dependencies",
+			"pico_generate_pio_header",
+			"add_custom_command",
+			"pico_add_dis_output",
+			"target_compile_definitions",
+			"target_include_directories"
+		],
+		"files" : 
+		[
+			"CMakeLists.txt",
+			"/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/CMakeLists.txt",
+			"/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/cmake/on_device.cmake",
+			"/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2350/boot_stage2/CMakeLists.txt",
+			"/Users/biasedlogic/.pico-sdk/sdk/2.3.0/tools/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 81,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 262,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 88,
+				"parent" : 2
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 79,
+				"parent" : 3
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 232,
+				"parent" : 0
+			},
+			{
+				"file" : 3
+			},
+			{
+				"command" : 5,
+				"file" : 3,
+				"line" : 103,
+				"parent" : 6
+			},
+			{
+				"command" : 4,
+				"file" : 3,
+				"line" : 79,
+				"parent" : 7
+			},
+			{
+				"command" : 7,
+				"file" : 0,
+				"line" : 125,
+				"parent" : 0
+			},
+			{
+				"command" : 6,
+				"file" : 4,
+				"line" : 278,
+				"parent" : 9
+			},
+			{
+				"command" : 9,
+				"file" : 2,
+				"line" : 76,
+				"parent" : 2
+			},
+			{
+				"command" : 8,
+				"file" : 2,
+				"line" : 60,
+				"parent" : 11
+			},
+			{
+				"command" : 10,
+				"file" : 0,
+				"line" : 122,
+				"parent" : 0
+			},
+			{
+				"command" : 10,
+				"file" : 0,
+				"line" : 138,
+				"parent" : 0
+			},
+			{
+				"command" : 10,
+				"file" : 2,
+				"line" : 93,
+				"parent" : 2
+			},
+			{
+				"command" : 10,
+				"file" : 0,
+				"line" : 135,
+				"parent" : 0
+			},
+			{
+				"command" : 10,
+				"file" : 0,
+				"line" : 137,
+				"parent" : 0
+			},
+			{
+				"command" : 10,
+				"file" : 0,
+				"line" : 133,
+				"parent" : 0
+			},
+			{
+				"command" : 11,
+				"file" : 4,
+				"line" : 285,
+				"parent" : 9
+			},
+			{
+				"command" : 11,
+				"file" : 0,
+				"line" : 222,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	},
+	"compileDependencies" : 
+	[
+		{
+			"backtrace" : 5,
+			"id" : "grbl::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "fatfs::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "sdcard::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "motors::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "trinamic::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "spindle::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "keypad::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "fans::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "laser::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "bluetooth::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "eeprom::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "plasma::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "misc_plugins::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "embroidery::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "tinyusb_device_unmarked::@36e52159cb4e937c58c5"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "pico_stdlib::@bdd74ac35cb4d45b5067"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "pico_unique_id::@36eb7f981929521e7e8e"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_dma::@0fb4e5fe7d96da9dd1e8"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_uart::@6760ac481d50fbd80aa4"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_pio::@e01f79172179c7736f7b"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_i2c::@bdef0ded4bb164050636"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_spi::@eafa2cefbeacba1047b8"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_gpio::@ef60da2a8d08f1b751dd"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_pwm::@e5ce456a53d74a369a3f"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_clocks::@252b8e5380721ae85cc3"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_flash::@49aa2da6eab3b3a59dee"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "pico_multicore::@9a13c1d01dbacaad7b33"
+		}
+	],
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-mcpu=cortex-m33 -mthumb -march=armv8-m.main+fp+dsp -mcmse -mfloat-abi=softfp -Og -g"
+				},
+				{
+					"backtrace" : 5,
+					"fragment" : "-fno-math-errno"
+				},
+				{
+					"backtrace" : 5,
+					"fragment" : "-ffunction-sections"
+				},
+				{
+					"backtrace" : 5,
+					"fragment" : "-fdata-sections"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 13,
+					"define" : "BUILD_DATE=\"20261213\""
+				},
+				{
+					"backtrace" : 5,
+					"define" : "CFG_TUSB_DEBUG=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "CFG_TUSB_MCU=OPT_MCU_RP2040"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "CFG_TUSB_OS=OPT_OS_PICO"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_BOOT_STAGE2_HEADERS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_ATOMIC=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_BIT_OPS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_BIT_OPS_PICO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_CLIB_INTERFACE=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_CRT0=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_CXX_OPTIONS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_DIVIDER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_DIVIDER_COMPILER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_DOUBLE=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_DOUBLE_PICO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_DOUBLE_PICO_DCP=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_FIX_RP2040_USB_DEVICE_ENUMERATION=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_FLASH=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_FLOAT=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_FLOAT_PICO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_FLOAT_PICO_VFP=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_INT64_OPS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_INT64_OPS_COMPILER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_MALLOC=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_MEM_OPS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_MEM_OPS_COMPILER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_MULTICORE=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_NEWLIB_INTERFACE=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PLATFORM=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PLATFORM_COMMON=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PLATFORM_COMPILER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PLATFORM_PANIC=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PLATFORM_SECTIONS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PRINTF=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PRINTF_PICO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_RUNTIME=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_RUNTIME_INIT=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_STANDARD_BINARY_INFO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_STANDARD_LINK=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_STDIO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_STDIO_UART=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_STDLIB=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_SYNC=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_SYNC_CRITICAL_SECTION=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_SYNC_MUTEX=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_SYNC_SEM=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_TIME=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_TIME_ADAPTER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_UNIQUE_ID=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_UTIL=1"
+				},
+				{
+					"backtrace" : 14,
+					"define" : "NEW_FATFS"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_32BIT=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_BOARD=\"PI_CNC_RP2354B\""
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_BUILD=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_CMAKE_BUILD_TYPE=\"Debug\""
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_COPY_TO_RAM=0"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_CXX_ENABLE_EXCEPTIONS=0"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_NO_FLASH=0"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_NO_HARDWARE=0"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_ON_DEVICE=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_RP2040_USB_DEVICE_UFRAME_FIX=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_RP2350=1"
+				},
+				{
+					"backtrace" : 15,
+					"define" : "PICO_TARGET_NAME=\"5X\""
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_THREAD_LOCAL_EMUTLS_CONFIRMED=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_THREAD_LOCAL_MODE_PER_THREAD=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_USE_BLOCKED_RAM=0"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_XIP_RAM=0"
+				},
+				{
+					"backtrace" : 16,
+					"define" : "PICO_XOSC_STARTUP_DELAY_MULTIPLIER=64"
+				},
+				{
+					"backtrace" : 17,
+					"define" : "RP2040"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "RP_MCU=2350"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 19,
+					"path" : "/Users/biasedlogic/Software/pico/build"
+				},
+				{
+					"backtrace" : 20,
+					"path" : "/Users/biasedlogic/Software/pico"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/fatfs"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_atomic/include"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/sdcard"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/motors"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/trinamic"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/spindle"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/keypad"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/fans"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/laser"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/bluetooth"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/eeprom"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/plugins"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/embroidery"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_spi/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_base_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/Software/pico/build/generated/pico_base"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/boards/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2350/pico_platform/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2350/hardware_regs/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_base/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_platform_common/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_platform_compiler/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_platform_panic/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_platform_sections/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_dcp/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2350/hardware_structs/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_rcp/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/hardware_claim/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_sync/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_sync_spin_lock/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_resets/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_clocks/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_gpio/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_irq/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_pll/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_vreg/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_watchdog/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_ticks/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_bootrom/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/boot_picoboot_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/boot_bootrom_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_boot_lock/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_flash/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_time/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_timer/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_sync/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_util/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_time_adapter/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_xosc/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_runtime_init/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_runtime/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_uart/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_bit_ops_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_divider_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_divider/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_double/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_float/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_malloc/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_binary_info/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_printf/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_multicore/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/boot_picobin_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_stdlib_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_stdio/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_stdio_uart/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_cxx_options/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2350/boot_stage2/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_thread_local/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_unique_id/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_flash/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_xip_cache/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_dma/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_pio/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_i2c/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_pwm/include"
+				}
+			],
+			"language" : "C",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				75,
+				76,
+				77,
+				78,
+				79,
+				80,
+				81,
+				82,
+				83,
+				84,
+				85,
+				86,
+				87,
+				88,
+				89,
+				90,
+				91,
+				92,
+				93,
+				94,
+				95,
+				96,
+				97,
+				98,
+				99,
+				100,
+				101,
+				102,
+				103,
+				104,
+				105,
+				106,
+				107,
+				108,
+				109,
+				110,
+				111,
+				112,
+				113,
+				114,
+				115,
+				116,
+				117,
+				118,
+				119,
+				120,
+				121,
+				122,
+				123,
+				124,
+				125,
+				126,
+				127,
+				128,
+				129,
+				130,
+				131,
+				132,
+				133,
+				134,
+				135,
+				136,
+				137,
+				138,
+				139,
+				140,
+				141,
+				142,
+				143,
+				144,
+				145,
+				146,
+				147,
+				148,
+				149,
+				150,
+				151,
+				152,
+				153,
+				154,
+				155,
+				156,
+				157,
+				158,
+				159,
+				160,
+				161,
+				162,
+				163,
+				164,
+				165,
+				166,
+				167,
+				168,
+				169,
+				170,
+				171,
+				172,
+				173,
+				174,
+				175,
+				176,
+				178,
+				179,
+				184,
+				188,
+				189,
+				191,
+				192,
+				194,
+				195,
+				196,
+				197,
+				198,
+				199,
+				200,
+				201,
+				202,
+				203,
+				204,
+				205
+			]
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-mcpu=cortex-m33 -mthumb -march=armv8-m.main+fp+dsp -mcmse -mfloat-abi=softfp -Og -g"
+				},
+				{
+					"backtrace" : 5,
+					"fragment" : "-fno-math-errno"
+				},
+				{
+					"backtrace" : 5,
+					"fragment" : "-ffunction-sections"
+				},
+				{
+					"backtrace" : 5,
+					"fragment" : "-fdata-sections"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 13,
+					"define" : "BUILD_DATE=\"20261213\""
+				},
+				{
+					"backtrace" : 5,
+					"define" : "CFG_TUSB_DEBUG=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "CFG_TUSB_MCU=OPT_MCU_RP2040"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "CFG_TUSB_OS=OPT_OS_PICO"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_BOOT_STAGE2_HEADERS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_ATOMIC=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_BIT_OPS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_BIT_OPS_PICO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_CLIB_INTERFACE=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_CRT0=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_CXX_OPTIONS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_DIVIDER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_DIVIDER_COMPILER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_DOUBLE=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_DOUBLE_PICO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_DOUBLE_PICO_DCP=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_FIX_RP2040_USB_DEVICE_ENUMERATION=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_FLASH=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_FLOAT=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_FLOAT_PICO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_FLOAT_PICO_VFP=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_INT64_OPS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_INT64_OPS_COMPILER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_MALLOC=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_MEM_OPS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_MEM_OPS_COMPILER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_MULTICORE=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_NEWLIB_INTERFACE=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PLATFORM=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PLATFORM_COMMON=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PLATFORM_COMPILER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PLATFORM_PANIC=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PLATFORM_SECTIONS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PRINTF=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PRINTF_PICO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_RUNTIME=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_RUNTIME_INIT=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_STANDARD_BINARY_INFO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_STANDARD_LINK=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_STDIO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_STDIO_UART=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_STDLIB=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_SYNC=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_SYNC_CRITICAL_SECTION=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_SYNC_MUTEX=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_SYNC_SEM=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_TIME=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_TIME_ADAPTER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_UNIQUE_ID=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_UTIL=1"
+				},
+				{
+					"backtrace" : 14,
+					"define" : "NEW_FATFS"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_32BIT=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_BOARD=\"PI_CNC_RP2354B\""
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_BUILD=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_CMAKE_BUILD_TYPE=\"Debug\""
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_COPY_TO_RAM=0"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_CXX_ENABLE_EXCEPTIONS=0"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_NO_FLASH=0"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_NO_HARDWARE=0"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_ON_DEVICE=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_RP2040_USB_DEVICE_UFRAME_FIX=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_RP2350=1"
+				},
+				{
+					"backtrace" : 15,
+					"define" : "PICO_TARGET_NAME=\"5X\""
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_THREAD_LOCAL_EMUTLS_CONFIRMED=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_THREAD_LOCAL_MODE_PER_THREAD=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_USE_BLOCKED_RAM=0"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_XIP_RAM=0"
+				},
+				{
+					"backtrace" : 16,
+					"define" : "PICO_XOSC_STARTUP_DELAY_MULTIPLIER=64"
+				},
+				{
+					"backtrace" : 17,
+					"define" : "RP2040"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "RP_MCU=2350"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 19,
+					"path" : "/Users/biasedlogic/Software/pico/build"
+				},
+				{
+					"backtrace" : 20,
+					"path" : "/Users/biasedlogic/Software/pico"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/fatfs"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_atomic/include"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/sdcard"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/motors"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/trinamic"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/spindle"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/keypad"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/fans"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/laser"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/bluetooth"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/eeprom"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/plugins"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/embroidery"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_spi/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_base_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/Software/pico/build/generated/pico_base"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/boards/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2350/pico_platform/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2350/hardware_regs/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_base/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_platform_common/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_platform_compiler/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_platform_panic/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_platform_sections/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_dcp/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2350/hardware_structs/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_rcp/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/hardware_claim/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_sync/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_sync_spin_lock/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_resets/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_clocks/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_gpio/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_irq/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_pll/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_vreg/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_watchdog/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_ticks/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_bootrom/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/boot_picoboot_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/boot_bootrom_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_boot_lock/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_flash/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_time/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_timer/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_sync/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_util/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_time_adapter/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_xosc/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_runtime_init/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_runtime/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_uart/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_bit_ops_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_divider_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_divider/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_double/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_float/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_malloc/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_binary_info/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_printf/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_multicore/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/boot_picobin_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_stdlib_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_stdio/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_stdio_uart/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_cxx_options/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2350/boot_stage2/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_thread_local/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_unique_id/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_flash/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_xip_cache/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_dma/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_pio/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_i2c/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_pwm/include"
+				}
+			],
+			"language" : "ASM",
+			"sourceIndexes" : 
+			[
+				67,
+				74,
+				177,
+				180,
+				181,
+				182,
+				183,
+				185,
+				186,
+				187,
+				193
+			]
+		},
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-mcpu=cortex-m33 -mthumb -march=armv8-m.main+fp+dsp -mcmse -mfloat-abi=softfp -Og -g"
+				},
+				{
+					"backtrace" : 5,
+					"fragment" : "-fno-math-errno"
+				},
+				{
+					"backtrace" : 5,
+					"fragment" : "-fno-exceptions"
+				},
+				{
+					"backtrace" : 5,
+					"fragment" : "-fno-unwind-tables"
+				},
+				{
+					"backtrace" : 5,
+					"fragment" : "-fno-rtti"
+				},
+				{
+					"backtrace" : 5,
+					"fragment" : "-fno-use-cxa-atexit"
+				},
+				{
+					"backtrace" : 5,
+					"fragment" : "-ffunction-sections"
+				},
+				{
+					"backtrace" : 5,
+					"fragment" : "-fdata-sections"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 13,
+					"define" : "BUILD_DATE=\"20261213\""
+				},
+				{
+					"backtrace" : 5,
+					"define" : "CFG_TUSB_DEBUG=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "CFG_TUSB_MCU=OPT_MCU_RP2040"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "CFG_TUSB_OS=OPT_OS_PICO"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_BOOT_STAGE2_HEADERS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_ATOMIC=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_BIT_OPS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_BIT_OPS_PICO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_CLIB_INTERFACE=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_CRT0=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_CXX_OPTIONS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_DIVIDER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_DIVIDER_COMPILER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_DOUBLE=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_DOUBLE_PICO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_DOUBLE_PICO_DCP=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_FIX_RP2040_USB_DEVICE_ENUMERATION=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_FLASH=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_FLOAT=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_FLOAT_PICO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_FLOAT_PICO_VFP=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_INT64_OPS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_INT64_OPS_COMPILER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_MALLOC=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_MEM_OPS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_MEM_OPS_COMPILER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_MULTICORE=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_NEWLIB_INTERFACE=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PLATFORM=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PLATFORM_COMMON=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PLATFORM_COMPILER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PLATFORM_PANIC=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PLATFORM_SECTIONS=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PRINTF=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_PRINTF_PICO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_RUNTIME=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_RUNTIME_INIT=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_STANDARD_BINARY_INFO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_STANDARD_LINK=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_STDIO=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_STDIO_UART=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_STDLIB=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_SYNC=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_SYNC_CRITICAL_SECTION=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_SYNC_MUTEX=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_SYNC_SEM=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_TIME=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_TIME_ADAPTER=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_UNIQUE_ID=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "LIB_PICO_UTIL=1"
+				},
+				{
+					"backtrace" : 14,
+					"define" : "NEW_FATFS"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_32BIT=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_BOARD=\"PI_CNC_RP2354B\""
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_BUILD=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_CMAKE_BUILD_TYPE=\"Debug\""
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_COPY_TO_RAM=0"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_CXX_ENABLE_EXCEPTIONS=0"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_NO_FLASH=0"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_NO_HARDWARE=0"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_ON_DEVICE=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_RP2040_USB_DEVICE_UFRAME_FIX=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_RP2350=1"
+				},
+				{
+					"backtrace" : 15,
+					"define" : "PICO_TARGET_NAME=\"5X\""
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_THREAD_LOCAL_EMUTLS_CONFIRMED=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_THREAD_LOCAL_MODE_PER_THREAD=1"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_USE_BLOCKED_RAM=0"
+				},
+				{
+					"backtrace" : 5,
+					"define" : "PICO_XIP_RAM=0"
+				},
+				{
+					"backtrace" : 16,
+					"define" : "PICO_XOSC_STARTUP_DELAY_MULTIPLIER=64"
+				},
+				{
+					"backtrace" : 17,
+					"define" : "RP2040"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "RP_MCU=2350"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 19,
+					"path" : "/Users/biasedlogic/Software/pico/build"
+				},
+				{
+					"backtrace" : 20,
+					"path" : "/Users/biasedlogic/Software/pico"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/fatfs"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_atomic/include"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/sdcard"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/motors"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/trinamic"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/spindle"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/keypad"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/fans"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/laser"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/bluetooth"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/eeprom"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/plugins"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/Software/pico/embroidery"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_spi/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_base_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/Software/pico/build/generated/pico_base"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/boards/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2350/pico_platform/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2350/hardware_regs/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_base/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_platform_common/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_platform_compiler/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_platform_panic/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_platform_sections/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_dcp/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2350/hardware_structs/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_rcp/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/hardware_claim/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_sync/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_sync_spin_lock/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_resets/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_clocks/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_gpio/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_irq/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_pll/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_vreg/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_watchdog/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_ticks/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_bootrom/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/boot_picoboot_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/boot_bootrom_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_boot_lock/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_flash/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_time/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_timer/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_sync/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_util/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_time_adapter/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_xosc/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_runtime_init/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_runtime/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_uart/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_bit_ops_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_divider_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_divider/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_double/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_float/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_malloc/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_binary_info/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_printf/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_multicore/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/boot_picobin_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_stdlib_headers/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_stdio/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_stdio_uart/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_cxx_options/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2350/boot_stage2/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_thread_local/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_unique_id/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_flash/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_xip_cache/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_dma/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_pio/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_i2c/include"
+				},
+				{
+					"backtrace" : 5,
+					"isSystem" : true,
+					"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_pwm/include"
+				}
+			],
+			"language" : "CXX",
+			"sourceIndexes" : 
+			[
+				190
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 10,
+			"id" : "5X_driverPIO_pio_h::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "bs2_default_library::@9e89cb6b53d747b62405"
+		}
+	],
+	"id" : "5X::@6890427a1f51a3e7e1df",
+	"interfaceIncludes" : 
+	[
+		{
+			"path" : "/Users/biasedlogic/Software/pico/build"
+		}
+	],
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-mcpu=cortex-m33 -mthumb -march=armv8-m.main+fp+dsp -mcmse -mfloat-abi=softfp -Og -g",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "-Wl,--build-id=none",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "-Wl,-Map=/Users/biasedlogic/Software/pico/build/5X.elf.map",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__ctzdi2",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_dadd",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_ddiv",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_dmul",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_drsub",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_dsub",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_cdcmpeq",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_cdrcmple",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_cdcmple",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_dcmpeq",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_dcmplt",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_dcmple",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_dcmpge",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_dcmpgt",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_dcmpun",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_i2d",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_ui2d",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_d2iz",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_d2uiz",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_l2d",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_ul2d",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_d2lz",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_d2ulz",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_d2f",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=sqrt",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=cos",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=sin",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=tan",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=atan2",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=exp",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=log",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=ldexp",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=copysign",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=trunc",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=floor",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=ceil",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=round",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=sincos",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=asin",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=acos",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=atan",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=sinh",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=cosh",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=tanh",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=asinh",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=acosh",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=atanh",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=exp2",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=log2",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=exp10",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=log10",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=pow",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=powint",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=hypot",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=cbrt",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=fmod",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=drem",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=remainder",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=remquo",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=expm1",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=log1p",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=fma",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_l2f",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_ul2f",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_f2lz",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=__aeabi_f2ulz",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=cosf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=sinf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=tanf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=atan2f",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=expf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=logf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=sincosf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=ldexpf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=copysignf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=truncf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=floorf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=ceilf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=roundf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=asinf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=acosf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=atanf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=sinhf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=coshf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=tanhf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=asinhf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=acoshf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=atanhf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=exp2f",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=log2f",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=exp10f",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=log10f",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=powf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=powintf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=hypotf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=cbrtf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=fmodf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=dremf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=remainderf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=remquof",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=expm1f",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=log1pf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=malloc",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=calloc",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=realloc",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=free",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,-L/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2350/pico_platform/script_include",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,-L/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_standard_link/script_include",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,-L/Users/biasedlogic/Software/pico/build/pico-sdk/src/rp2_common/pico_standard_link",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--script=/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2350/pico_platform/script_include/default_locations.ld",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-T/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2350/pico_platform/memmap_default.ld",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-nostartfiles",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,-z,max-page-size=4096",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--gc-sections",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--no-warn-rwx-segments",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=sprintf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=snprintf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=vsnprintf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=printf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=vprintf",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=puts",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=putchar",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--wrap=getchar",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 8,
+				"fragment" : "pico-sdk/src/rp2350/boot_stage2/CMakeFiles/bs2_default_library.dir/./bs2_default_padded.S.o",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"linkLibraries" : 
+	[
+		{
+			"backtrace" : 5,
+			"id" : "grbl::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "fatfs::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "sdcard::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "motors::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "trinamic::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "spindle::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "keypad::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "fans::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "laser::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "bluetooth::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "eeprom::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "plasma::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "misc_plugins::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "embroidery::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "tinyusb_device_unmarked::@36e52159cb4e937c58c5"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "pico_stdlib::@bdd74ac35cb4d45b5067"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "pico_unique_id::@36eb7f981929521e7e8e"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_dma::@0fb4e5fe7d96da9dd1e8"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_uart::@6760ac481d50fbd80aa4"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_pio::@e01f79172179c7736f7b"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_i2c::@bdef0ded4bb164050636"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_spi::@eafa2cefbeacba1047b8"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_gpio::@ef60da2a8d08f1b751dd"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_pwm::@e5ce456a53d74a369a3f"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_clocks::@252b8e5380721ae85cc3"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "hardware_flash::@49aa2da6eab3b3a59dee"
+		},
+		{
+			"backtrace" : 5,
+			"id" : "pico_multicore::@9a13c1d01dbacaad7b33"
+		}
+	],
+	"name" : "5X",
+	"nameOnDisk" : "5X.elf",
+	"orderDependencies" : 
+	[
+		{
+			"backtrace" : 12,
+			"id" : "picotool::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 12,
+			"id" : "5X::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 10,
+			"id" : "5X_driverPIO_pio_h::@6890427a1f51a3e7e1df"
+		}
+	],
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59,
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				75,
+				76,
+				77,
+				78,
+				79,
+				80,
+				81,
+				82,
+				83,
+				84,
+				85,
+				86,
+				87,
+				88,
+				89,
+				90,
+				91,
+				92,
+				93,
+				94,
+				95,
+				96,
+				97,
+				98,
+				99,
+				100,
+				101,
+				102,
+				103,
+				104,
+				105,
+				106,
+				107,
+				108,
+				109,
+				110,
+				111,
+				112,
+				113,
+				114,
+				115,
+				116,
+				117,
+				118,
+				119,
+				120,
+				121,
+				122,
+				123,
+				124,
+				125,
+				126,
+				127,
+				128,
+				129,
+				130,
+				131,
+				132,
+				133,
+				134,
+				135,
+				136,
+				137,
+				138,
+				139,
+				140,
+				141,
+				142,
+				143,
+				144,
+				145,
+				146,
+				147,
+				148,
+				149,
+				150,
+				151,
+				152,
+				153,
+				154,
+				155,
+				156,
+				157,
+				158,
+				159,
+				160,
+				161,
+				162,
+				163,
+				164,
+				165,
+				166,
+				167,
+				168,
+				169,
+				170,
+				171,
+				172,
+				173,
+				174,
+				175,
+				176,
+				178,
+				179,
+				184,
+				188,
+				189,
+				190,
+				191,
+				192,
+				194,
+				195,
+				196,
+				197,
+				198,
+				199,
+				200,
+				201,
+				202,
+				203,
+				204,
+				205
+			]
+		},
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				67,
+				74,
+				177,
+				180,
+				181,
+				182,
+				183,
+				185,
+				186,
+				187,
+				193
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "main.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "driver.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "serial.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "usb_serial.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "stdio_usb_descriptors.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "flash.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "i2c.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "spi.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "sr16_out.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "ioports.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "ioports_analog.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "tmc_uart.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "my_plugin.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "littlefs/lfs.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "littlefs/lfs_util.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"backtraces" : 
+			[
+				1
+			],
+			"compileGroupIndex" : 0,
+			"path" : "littlefs_hal.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/grbllib.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/coolant_control.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/crossbar.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/crc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/nvs_buffer.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/gcode.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/machine_limits.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/messages.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/modbus.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/modbus_rtu.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/motion_control.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/my_plugin.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/nuts_bolts.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/override.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/planner.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/protocol.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/report.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/settings.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/sleep.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/spindle_control.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/state_machine.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/stream.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/stream_file.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/stream_passthru.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/stepper.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/stepper2.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/strutils.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/system.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/tool_change.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/alarms.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/errors.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/ngc_params.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/ngc_expr.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/ngc_flowctrl.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/regex.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/ioports.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/vfs.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/canbus.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/pid.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/kinematics/corexy.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/kinematics/wall_plotter.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/kinematics/delta.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "grbl/kinematics/polar.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "fatfs/ff.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "fatfs/ffsystem.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "fatfs/ffunicode.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "fatfs/diskio.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_spi/spi.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2350/pico_platform/platform.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_platform_common/common.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_platform_panic/panic.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 1,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_platform_panic/custom_panic_function.S",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/hardware_claim/claim.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_sync/sync.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_clocks/clocks.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_gpio/gpio.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_irq/irq.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 1,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_irq/irq_handler_chain.S",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_sync/sem.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_sync/lock_core.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_sync/mutex.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_sync/critical_section.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_time/time.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_time/timeout_helper.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_timer/timer.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_util/datetime.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_util/fixed_bitset.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_util/pheap.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_util/queue.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_pll/pll.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_vreg/vreg.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_watchdog/watchdog.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_ticks/ticks.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_bootrom/bootrom.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_bootrom/bootrom_lock.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_boot_lock/boot_lock.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_flash/flash.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_xosc/xosc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "sdcard/fs_fatfs.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "sdcard/fs_littlefs.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "sdcard/fs_stream.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "sdcard/macros.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "sdcard/sdcard.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "sdcard/ymodem.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "motors/trinamic.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "trinamic/common.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "trinamic/tmc_interface.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "trinamic/tmc2130.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "trinamic/tmc2130hal.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "trinamic/tmc2209.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "trinamic/tmc2209hal.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "trinamic/tmc2660.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "trinamic/tmc2660hal.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "trinamic/tmc5160.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "trinamic/tmc5160hal.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "spindle/select.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "spindle/offset.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "spindle/onoff.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "spindle/pwm_clone.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "spindle/stepper.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "spindle/vfd/spindle.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "spindle/vfd/huanyang.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "spindle/vfd/huanyang2.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "spindle/vfd/h100.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "spindle/vfd/modvfd.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "spindle/vfd/gs20.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "spindle/vfd/yl620.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "spindle/vfd/nowforever.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "keypad/keypad.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "fans/fans.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "laser/coolant.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "laser/lb_clusters.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "laser/ppi.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "laser/co2.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "bluetooth/hc_05.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "eeprom/eeprom_24LC16B.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "eeprom/eeprom_24AAxxx.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "plasma/thc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "plasma/linuxcnc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "plasma/sheetcam.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "plugins/bltouch.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "plugins/esp_at.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "plugins/eventout.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "plugins/feed_override_m220.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "plugins/homing_pulloff.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "plugins/pca9654e.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "plugins/mcp3221.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "plugins/mcp4725.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "plugins/pwm_servo_m280.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "plugins/rgb_led_m150.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "plugins/rgb_led_strips.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "embroidery/embroidery.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "embroidery/brother.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "embroidery/tajima.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/device/usbd.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/device/usbd_control.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/class/audio/audio_device.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/class/cdc/cdc_device.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/class/dfu/dfu_device.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/class/dfu/dfu_rt_device.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/class/hid/hid_device.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/class/midi/midi_device.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/class/msc/msc_device.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/class/net/ecm_rndis_device.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/class/net/ncm_device.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/class/usbtmc/usbtmc_device.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/class/vendor/vendor_device.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/class/video/video_device.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/tusb.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/lib/tinyusb/src/common/tusb_fifo.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_stdlib/stdlib.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_uart/uart.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_divider/divider.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_runtime/runtime.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_runtime_init/runtime_init.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_runtime_init/runtime_init_clocks.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 1,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_divider/divider_compiler.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_double/double_math.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 1,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_double/double_aeabi_dcp.S",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 1,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_double/double_fma_dcp.S",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 1,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_double/double_sci_m33.S",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 1,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_double/double_conv_m33.S",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_float/float_math.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 1,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_float/float_conv32_vfp.S",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 1,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_float/float_common_m33.S",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 1,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_float/float_sci_m33_vfp.S",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_malloc/malloc.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_atomic/atomic.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 2,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_cxx_options/new_delete.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_standard_binary_info/standard_binary_info.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_printf/printf.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 1,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_crt0/crt0.S",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_clib_interface/newlib_interface.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_clib_interface/cxa_guard.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_stdio/stdio.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_stdio_uart/stdio_uart.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_thread_local/thread_local.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_unique_id/unique_id.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_flash/flash.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_xip_cache/xip_cache.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_dma/dma.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_pio/pio.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/hardware_i2c/i2c.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"backtraces" : 
+			[
+				5
+			],
+			"compileGroupIndex" : 0,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/rp2_common/pico_multicore/multicore.c",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

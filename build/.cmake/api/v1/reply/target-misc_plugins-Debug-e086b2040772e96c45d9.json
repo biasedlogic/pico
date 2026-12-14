@@ -1,0 +1,127 @@
+{
+	"abstract" : true,
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"include"
+		],
+		"files" : 
+		[
+			"plugins/CMakeLists.txt",
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 75,
+				"parent" : 0
+			},
+			{
+				"file" : 0,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 1,
+				"parent" : 2
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	},
+	"id" : "misc_plugins::@6890427a1f51a3e7e1df",
+	"interfaceIncludes" : 
+	[
+		{
+			"path" : "/Users/biasedlogic/Software/pico/plugins"
+		}
+	],
+	"interfaceSources" : 
+	[
+		{
+			"path" : "plugins/bltouch.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "plugins/esp_at.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "plugins/eventout.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "plugins/feed_override_m220.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "plugins/homing_pulloff.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "plugins/pca9654e.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "plugins/mcp3221.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "plugins/mcp4725.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "plugins/pwm_servo_m280.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "plugins/rgb_led_m150.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "plugins/rgb_led_strips.c",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"name" : "misc_plugins",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"interfaceSourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10
+			],
+			"name" : "Source Files",
+			"sourceIndexes" : []
+		}
+	],
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

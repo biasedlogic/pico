@@ -1,0 +1,48 @@
+{
+	"abstract" : true,
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library"
+		],
+		"files" : 
+		[
+			"/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_binary_info/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 1,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	},
+	"id" : "pico_binary_info_headers::@2be179807169b375a57c",
+	"interfaceIncludes" : 
+	[
+		{
+			"isSystem" : true,
+			"path" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_binary_info/include"
+		}
+	],
+	"name" : "pico_binary_info_headers",
+	"paths" : 
+	{
+		"build" : "pico-sdk/src/common/pico_binary_info",
+		"source" : "/Users/biasedlogic/.pico-sdk/sdk/2.3.0/src/common/pico_binary_info"
+	},
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}

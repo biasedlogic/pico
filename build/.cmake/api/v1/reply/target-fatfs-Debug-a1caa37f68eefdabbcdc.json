@@ -1,0 +1,121 @@
+{
+	"abstract" : true,
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"include",
+			"target_link_libraries"
+		],
+		"files" : 
+		[
+			"fatfs/CMakeLists.txt",
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 63,
+				"parent" : 0
+			},
+			{
+				"file" : 0,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 1,
+				"parent" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 11,
+				"parent" : 2
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	},
+	"id" : "fatfs::@6890427a1f51a3e7e1df",
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "hardware_spi::@eafa2cefbeacba1047b8"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "hardware_gpio::@ef60da2a8d08f1b751dd"
+		}
+	],
+	"interfaceIncludes" : 
+	[
+		{
+			"path" : "/Users/biasedlogic/Software/pico/fatfs"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 4,
+			"id" : "hardware_spi::@eafa2cefbeacba1047b8"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "hardware_gpio::@ef60da2a8d08f1b751dd"
+		}
+	],
+	"interfaceSources" : 
+	[
+		{
+			"path" : "fatfs/ff.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "fatfs/ffsystem.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "fatfs/ffunicode.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"path" : "fatfs/diskio.c",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"name" : "fatfs",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"interfaceSourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3
+			],
+			"name" : "Source Files",
+			"sourceIndexes" : []
+		}
+	],
+	"sources" : [],
+	"type" : "INTERFACE_LIBRARY"
+}
